@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="gcm_defaultSenderId" translatable="false">217769743740</string>
+  <string name="google_storage_bucket" translatable="false">ball-pillars.appspot.com</string>
+  <string name="project_id" translatable="false">ball-pillars</string>
+  <string name="google_api_key" translatable="false">AIzaSyACQTKAyf56-UVKOhe1mgoJzmST4nX9HDs</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyACQTKAyf56-UVKOhe1mgoJzmST4nX9HDs</string>
+  <string name="google_app_id" translatable="false">1:217769743740:android:ee9059824e074b691900f9</string>
+</resources>

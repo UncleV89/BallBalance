@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217769743740",
+    "project_id": "ball-pillars",
+    "storage_bucket": "ball-pillars.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217769743740:android:ee9059824e074b691900f9",
+        "android_client_info": {
+          "package_name": "com.akpublish.rock.go.tile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACQTKAyf56-UVKOhe1mgoJzmST4nX9HDs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
